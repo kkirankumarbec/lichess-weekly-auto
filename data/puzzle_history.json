@@ -312,5 +312,23 @@
       "promotion"
     ],
     "lichessUrl": "https://lichess.org/training/kGK82"
+  },
+  {
+    "puzzleId": "1Ll1Q",
+    "date": "2026-11-30",
+    "week": "2026-W49",
+    "pulledAtUtc": "2026-11-30 08:52:49",
+    "fen": "6k1/1p4pp/4pp2/8/2P2PPn/P2Nb1nP/1P6/2NBK3 b - - 9 33",
+    "sideToMove": "black",
+    "solution": [
+      "h4g2"
+    ],
+    "rating": 1016,
+    "themes": [
+      "mateIn1",
+      "oneMove",
+      "endgame"
+    ],
+    "lichessUrl": "https://lichess.org/training/1Ll1Q"
   }
 ]

@@ -1,22 +1,18 @@
 {
-  "puzzleId": "kGK82",
-  "date": "2026-11-27",
-  "week": "2026-W48",
-  "pulledAtUtc": "2026-11-27 08:57:45",
-  "fen": "8/3P2kp/p3p3/1pr1Pr2/8/P5B1/2p4P/3R2K1 w - - 0 37",
-  "sideToMove": "white",
+  "puzzleId": "1Ll1Q",
+  "date": "2026-11-30",
+  "week": "2026-W49",
+  "pulledAtUtc": "2026-11-30 08:52:49",
+  "fen": "6k1/1p4pp/4pp2/8/2P2PPn/P2Nb1nP/1P6/2NBK3 b - - 9 33",
+  "sideToMove": "black",
   "solution": [
-    "d7d8q",
-    "c2d1r",
-    "d8d1"
+    "h4g2"
   ],
-  "rating": 1049,
+  "rating": 1016,
   "themes": [
-    "endgame",
-    "advancedPawn",
-    "short",
-    "advantage",
-    "promotion"
+    "mateIn1",
+    "oneMove",
+    "endgame"
   ],
-  "lichessUrl": "https://lichess.org/training/kGK82"
+  "lichessUrl": "https://lichess.org/training/1Ll1Q"
 }
