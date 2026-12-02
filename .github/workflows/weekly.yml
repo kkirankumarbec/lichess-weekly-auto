@@ -2,7 +2,12 @@ name: Weekly Lichess Tournament
 
 on:
   schedule:
-    - cron: '30 3 * * 3'
+    # GitHub often delays or drops scheduled runs, so there are backup tries.
+    # The script skips if this Wednesday's tournament already exists.
+    - cron: '30 3 * * 3'    # 9:00 AM IST
+    - cron: '30 6 * * 3'    # 12:00 PM IST (backup)
+    - cron: '30 9 * * 3'    # 3:00 PM IST (backup)
+    - cron: '0 12 * * 3'    # 5:30 PM IST (backup)
   workflow_dispatch: {}
 
 permissions:
@@ -48,4 +53,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add counter.txt last_tournament.json
           git diff --cached --quiet || git commit -m "Record weekly tournament"
+          git pull --rebase origin main
           git push

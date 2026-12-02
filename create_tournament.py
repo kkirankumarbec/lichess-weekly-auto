@@ -129,6 +129,16 @@ def main():
         counter_n = None
     else:
         start = next_wednesday()
+        target_ist_date = (start + IST_OFFSET).strftime("%Y-%m-%d")
+        try:
+            with open(LAST_TOURNAMENT_FILE) as f:
+                last = json.load(f)
+        except (FileNotFoundError, ValueError):
+            last = {}
+        if last.get("ist_date") == target_ist_date:
+            print(f"Tournament {last.get('code')} for {target_ist_date} "
+                  f"already exists - nothing to do.")
+            return
         counter_n = load_counter()
         code = f"KCC{counter_n}"
 
