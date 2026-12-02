@@ -1,18 +1,23 @@
 {
-  "puzzleId": "1Ll1Q",
-  "date": "2026-11-30",
+  "puzzleId": "zLqDz",
+  "date": "2026-12-02",
   "week": "2026-W49",
-  "pulledAtUtc": "2026-11-30 08:52:49",
-  "fen": "6k1/1p4pp/4pp2/8/2P2PPn/P2Nb1nP/1P6/2NBK3 b - - 9 33",
+  "pulledAtUtc": "2026-12-02 21:55:41",
+  "fen": "4r3/pp3k1p/4Np2/3pnP1q/2p3p1/2P3P1/PPB2QK1/4R3 b - - 3 35",
   "sideToMove": "black",
   "solution": [
-    "h4g2"
+    "h5h3",
+    "g2g1",
+    "e5f3",
+    "f2f3",
+    "g4f3"
   ],
-  "rating": 1016,
+  "rating": 1011,
   "themes": [
-    "mateIn1",
-    "oneMove",
-    "endgame"
+    "middlegame",
+    "crushing",
+    "fork",
+    "long"
   ],
-  "lichessUrl": "https://lichess.org/training/1Ll1Q"
+  "lichessUrl": "https://lichess.org/training/zLqDz"
 }

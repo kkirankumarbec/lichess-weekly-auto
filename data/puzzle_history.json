@@ -330,5 +330,28 @@
       "endgame"
     ],
     "lichessUrl": "https://lichess.org/training/1Ll1Q"
+  },
+  {
+    "puzzleId": "zLqDz",
+    "date": "2026-12-02",
+    "week": "2026-W49",
+    "pulledAtUtc": "2026-12-02 21:55:41",
+    "fen": "4r3/pp3k1p/4Np2/3pnP1q/2p3p1/2P3P1/PPB2QK1/4R3 b - - 3 35",
+    "sideToMove": "black",
+    "solution": [
+      "h5h3",
+      "g2g1",
+      "e5f3",
+      "f2f3",
+      "g4f3"
+    ],
+    "rating": 1011,
+    "themes": [
+      "middlegame",
+      "crushing",
+      "fork",
+      "long"
+    ],
+    "lichessUrl": "https://lichess.org/training/zLqDz"
   }
 ]
