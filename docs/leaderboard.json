@@ -1,7 +1,32 @@
 {
-  "updatedAtUtc": "2026-12-02 13:45:26",
+  "updatedAtUtc": "2026-12-03 17:59:24",
   "week": "2026-W49",
-  "thisWeek": [],
+  "thisWeek": [
+    {
+      "name": "kavinesh",
+      "points": 1
+    },
+    {
+      "name": "Mugdha SV",
+      "points": 1
+    },
+    {
+      "name": "Nighin",
+      "points": 1
+    },
+    {
+      "name": "Sai Sushvith C",
+      "points": 1
+    },
+    {
+      "name": "Shivansh Shailesh",
+      "points": 1
+    },
+    {
+      "name": "Varunya",
+      "points": 1
+    }
+  ],
   "allTime": [
     {
       "name": "Kaish",
@@ -9,10 +34,14 @@
     },
     {
       "name": "Shivansh Shailesh",
-      "points": 6
+      "points": 7
     },
     {
       "name": "Nithin",
+      "points": 4
+    },
+    {
+      "name": "Sai Sushvith C",
       "points": 4
     },
     {
@@ -20,7 +49,11 @@
       "points": 3
     },
     {
-      "name": "Sai Sushvith C",
+      "name": "Mugdha SV",
+      "points": 3
+    },
+    {
+      "name": "Varunya",
       "points": 3
     },
     {
@@ -36,11 +69,11 @@
       "points": 2
     },
     {
-      "name": "KavishAnto1",
+      "name": "kavinesh",
       "points": 2
     },
     {
-      "name": "Mugdha SV",
+      "name": "KavishAnto1",
       "points": 2
     },
     {
@@ -52,10 +85,6 @@
       "points": 2
     },
     {
-      "name": "Varunya",
-      "points": 2
-    },
-    {
       "name": "Arjun sarathi",
       "points": 1
     },
@@ -64,15 +93,15 @@
       "points": 1
     },
     {
-      "name": "kavinesh",
-      "points": 1
-    },
-    {
       "name": "Krishn",
       "points": 1
     },
     {
       "name": "Mugdha_SV",
+      "points": 1
+    },
+    {
+      "name": "Nighin",
       "points": 1
     },
     {
