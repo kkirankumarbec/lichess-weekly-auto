@@ -353,5 +353,23 @@
       "long"
     ],
     "lichessUrl": "https://lichess.org/training/zLqDz"
+  },
+  {
+    "puzzleId": "8nUPi",
+    "date": "2026-12-04",
+    "week": "2026-W49",
+    "pulledAtUtc": "2026-12-04 13:28:29",
+    "fen": "4k3/pp2pq2/3pnN2/5K2/4P1P1/1P3P2/P2R4/5B1R b - - 4 39",
+    "sideToMove": "black",
+    "solution": [
+      "f7f6"
+    ],
+    "rating": 936,
+    "themes": [
+      "oneMove",
+      "mateIn1",
+      "endgame"
+    ],
+    "lichessUrl": "https://lichess.org/training/8nUPi"
   }
 ]
