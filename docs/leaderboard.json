@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2026-12-04 10:11:41",
+  "updatedAtUtc": "2026-12-04 20:39:01",
   "week": "2026-W49",
   "thisWeek": [
     {
@@ -25,6 +25,10 @@
     {
       "name": "Varunya",
       "points": 1
+    },
+    {
+      "name": "Vyaan",
+      "points": 1
     }
   ],
   "allTime": [
@@ -45,6 +49,10 @@
       "points": 4
     },
     {
+      "name": "Vyaan",
+      "points": 4
+    },
+    {
       "name": "Daivik Mukherjee",
       "points": 3
     },
@@ -54,10 +62,6 @@
     },
     {
       "name": "Varunya",
-      "points": 3
-    },
-    {
-      "name": "Vyaan",
       "points": 3
     },
     {
