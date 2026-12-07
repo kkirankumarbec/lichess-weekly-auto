@@ -1,18 +1,25 @@
 {
-  "puzzleId": "8nUPi",
-  "date": "2026-12-04",
-  "week": "2026-W49",
-  "pulledAtUtc": "2026-12-04 13:28:29",
-  "fen": "4k3/pp2pq2/3pnN2/5K2/4P1P1/1P3P2/P2R4/5B1R b - - 4 39",
-  "sideToMove": "black",
+  "puzzleId": "jaKwb",
+  "date": "2026-12-07",
+  "week": "2026-W50",
+  "pulledAtUtc": "2026-12-07 08:47:35",
+  "fen": "8/8/5p2/1P6/2K2kp1/8/8/8 w - - 0 52",
+  "sideToMove": "white",
   "solution": [
-    "f7f6"
+    "b5b6",
+    "f4e4",
+    "b6b7",
+    "g4g3",
+    "b7b8q"
   ],
-  "rating": 936,
+  "rating": 676,
   "themes": [
-    "oneMove",
-    "mateIn1",
-    "endgame"
+    "endgame",
+    "advancedPawn",
+    "crushing",
+    "long",
+    "promotion",
+    "pawnEndgame"
   ],
-  "lichessUrl": "https://lichess.org/training/8nUPi"
+  "lichessUrl": "https://lichess.org/training/jaKwb"
 }
