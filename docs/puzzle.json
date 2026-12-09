@@ -1,25 +1,19 @@
 {
-  "puzzleId": "jaKwb",
-  "date": "2026-12-07",
+  "puzzleId": "AaO98",
+  "date": "2026-12-09",
   "week": "2026-W50",
-  "pulledAtUtc": "2026-12-07 08:47:35",
-  "fen": "8/8/5p2/1P6/2K2kp1/8/8/8 w - - 0 52",
+  "pulledAtUtc": "2026-12-09 11:52:29",
+  "fen": "rn1qkb1r/pbppnp2/1p4pp/3NP1BQ/2B5/8/PPP2PPP/R3K1NR w KQkq - 0 10",
   "sideToMove": "white",
   "solution": [
-    "b5b6",
-    "f4e4",
-    "b6b7",
-    "g4g3",
-    "b7b8q"
+    "d5f6"
   ],
-  "rating": 676,
+  "rating": 1069,
   "themes": [
-    "endgame",
-    "advancedPawn",
-    "crushing",
-    "long",
-    "promotion",
-    "pawnEndgame"
+    "oneMove",
+    "opening",
+    "mateIn1",
+    "smotheredMate"
   ],
-  "lichessUrl": "https://lichess.org/training/jaKwb"
+  "lichessUrl": "https://lichess.org/training/AaO98"
 }

@@ -396,5 +396,24 @@
       "pawnEndgame"
     ],
     "lichessUrl": "https://lichess.org/training/jaKwb"
+  },
+  {
+    "puzzleId": "AaO98",
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "pulledAtUtc": "2026-12-09 11:52:29",
+    "fen": "rn1qkb1r/pbppnp2/1p4pp/3NP1BQ/2B5/8/PPP2PPP/R3K1NR w KQkq - 0 10",
+    "sideToMove": "white",
+    "solution": [
+      "d5f6"
+    ],
+    "rating": 1069,
+    "themes": [
+      "oneMove",
+      "opening",
+      "mateIn1",
+      "smotheredMate"
+    ],
+    "lichessUrl": "https://lichess.org/training/AaO98"
   }
 ]
