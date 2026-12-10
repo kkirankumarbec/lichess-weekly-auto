@@ -1,8 +1,8 @@
 # KidsChessClub standings
 
-_Updated after KCC102 (09 Dec 2026)._
+_Updated after KCC103 (16 Dec 2026)._
 
-## December 2026 toppers (after 1 match(es))
+## December 2026 toppers (after 2 match(es))
 
 Points per match: 1st=5, 2nd=4, 3rd=3, 4th=2, 5th=1.
 
@@ -10,7 +10,7 @@ Points per match: 1st=5, 2nd=4, 3rd=3, 4th=2, 5th=1.
 |---|--------|--------|
 | - | (no points yet) | 0 |
 
-### KCC102 - top 5
+### KCC103 - top 5
 
 | Rank | Player |
 |------|--------|
