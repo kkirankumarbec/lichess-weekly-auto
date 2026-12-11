@@ -415,5 +415,27 @@
       "smotheredMate"
     ],
     "lichessUrl": "https://lichess.org/training/AaO98"
+  },
+  {
+    "puzzleId": "ffkg4",
+    "date": "2026-12-11",
+    "week": "2026-W50",
+    "pulledAtUtc": "2026-12-11 15:36:54",
+    "fen": "r1b2r1k/pp4pp/2pQ4/5p2/2B4q/2N5/PPP3PP/R1B1R2K b - - 0 16",
+    "sideToMove": "black",
+    "solution": [
+      "h4e1",
+      "c4f1",
+      "e1f1"
+    ],
+    "rating": 730,
+    "themes": [
+      "mateIn2",
+      "middlegame",
+      "short",
+      "kingsideAttack",
+      "hangingPiece"
+    ],
+    "lichessUrl": "https://lichess.org/training/ffkg4"
   }
 ]

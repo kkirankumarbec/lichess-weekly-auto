@@ -1,19 +1,22 @@
 {
-  "puzzleId": "AaO98",
-  "date": "2026-12-09",
+  "puzzleId": "ffkg4",
+  "date": "2026-12-11",
   "week": "2026-W50",
-  "pulledAtUtc": "2026-12-09 11:52:29",
-  "fen": "rn1qkb1r/pbppnp2/1p4pp/3NP1BQ/2B5/8/PPP2PPP/R3K1NR w KQkq - 0 10",
-  "sideToMove": "white",
+  "pulledAtUtc": "2026-12-11 15:36:54",
+  "fen": "r1b2r1k/pp4pp/2pQ4/5p2/2B4q/2N5/PPP3PP/R1B1R2K b - - 0 16",
+  "sideToMove": "black",
   "solution": [
-    "d5f6"
+    "h4e1",
+    "c4f1",
+    "e1f1"
   ],
-  "rating": 1069,
+  "rating": 730,
   "themes": [
-    "oneMove",
-    "opening",
-    "mateIn1",
-    "smotheredMate"
+    "mateIn2",
+    "middlegame",
+    "short",
+    "kingsideAttack",
+    "hangingPiece"
   ],
-  "lichessUrl": "https://lichess.org/training/AaO98"
+  "lichessUrl": "https://lichess.org/training/ffkg4"
 }
