@@ -1,7 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-12 05:42:07",
+  "updatedAtUtc": "2026-12-12 23:55:44",
   "week": "2026-W50",
   "thisWeek": [
+    {
+      "name": "Kaish",
+      "points": 2
+    },
     {
       "name": "Arya",
       "points": 1
@@ -12,10 +16,6 @@
     },
     {
       "name": "hima bindu",
-      "points": 1
-    },
-    {
-      "name": "Kaish",
       "points": 1
     },
     {
@@ -33,12 +33,16 @@
     {
       "name": "Shivansh Shailesh",
       "points": 1
+    },
+    {
+      "name": "Vyaan",
+      "points": 1
     }
   ],
   "allTime": [
     {
       "name": "Kaish",
-      "points": 12
+      "points": 13
     },
     {
       "name": "Shivansh Shailesh",
@@ -49,15 +53,15 @@
       "points": 5
     },
     {
+      "name": "Vyaan",
+      "points": 5
+    },
+    {
       "name": "Mugdha SV",
       "points": 4
     },
     {
       "name": "Sai Sushvith C",
-      "points": 4
-    },
-    {
-      "name": "Vyaan",
       "points": 4
     },
     {
