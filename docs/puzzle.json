@@ -1,22 +1,21 @@
 {
-  "puzzleId": "ffkg4",
-  "date": "2026-12-11",
-  "week": "2026-W50",
-  "pulledAtUtc": "2026-12-11 15:36:54",
-  "fen": "r1b2r1k/pp4pp/2pQ4/5p2/2B4q/2N5/PPP3PP/R1B1R2K b - - 0 16",
-  "sideToMove": "black",
+  "puzzleId": "NeBsk",
+  "date": "2026-12-14",
+  "week": "2026-W51",
+  "pulledAtUtc": "2026-12-14 14:45:08",
+  "fen": "3k1r2/p1pp2pp/1p4q1/1P2R3/P1pP4/2P5/4b1PP/5RK1 w - - 0 24",
+  "sideToMove": "white",
   "solution": [
-    "h4e1",
-    "c4f1",
-    "e1f1"
+    "f1f8",
+    "g6e8",
+    "e5e8"
   ],
-  "rating": 730,
+  "rating": 713,
   "themes": [
-    "mateIn2",
-    "middlegame",
     "short",
-    "kingsideAttack",
-    "hangingPiece"
+    "hangingPiece",
+    "endgame",
+    "mateIn2"
   ],
-  "lichessUrl": "https://lichess.org/training/ffkg4"
+  "lichessUrl": "https://lichess.org/training/NeBsk"
 }
