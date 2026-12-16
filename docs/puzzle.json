@@ -1,21 +1,21 @@
 {
-  "puzzleId": "NeBsk",
-  "date": "2026-12-14",
+  "puzzleId": "oWZAD",
+  "date": "2026-12-16",
   "week": "2026-W51",
-  "pulledAtUtc": "2026-12-14 14:45:08",
-  "fen": "3k1r2/p1pp2pp/1p4q1/1P2R3/P1pP4/2P5/4b1PP/5RK1 w - - 0 24",
-  "sideToMove": "white",
+  "pulledAtUtc": "2026-12-16 11:53:05",
+  "fen": "3R4/8/8/8/8/6k1/2r5/6K1 b - - 39 84",
+  "sideToMove": "black",
   "solution": [
-    "f1f8",
-    "g6e8",
-    "e5e8"
+    "c2c1",
+    "d8d1",
+    "c1d1"
   ],
-  "rating": 713,
+  "rating": 754,
   "themes": [
     "short",
-    "hangingPiece",
+    "rookEndgame",
     "endgame",
     "mateIn2"
   ],
-  "lichessUrl": "https://lichess.org/training/NeBsk"
+  "lichessUrl": "https://lichess.org/training/oWZAD"
 }

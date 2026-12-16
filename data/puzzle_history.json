@@ -458,5 +458,26 @@
       "mateIn2"
     ],
     "lichessUrl": "https://lichess.org/training/NeBsk"
+  },
+  {
+    "puzzleId": "oWZAD",
+    "date": "2026-12-16",
+    "week": "2026-W51",
+    "pulledAtUtc": "2026-12-16 11:53:05",
+    "fen": "3R4/8/8/8/8/6k1/2r5/6K1 b - - 39 84",
+    "sideToMove": "black",
+    "solution": [
+      "c2c1",
+      "d8d1",
+      "c1d1"
+    ],
+    "rating": 754,
+    "themes": [
+      "short",
+      "rookEndgame",
+      "endgame",
+      "mateIn2"
+    ],
+    "lichessUrl": "https://lichess.org/training/oWZAD"
   }
 ]
