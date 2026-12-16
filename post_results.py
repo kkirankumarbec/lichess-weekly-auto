@@ -13,6 +13,10 @@ NOTIFY_EMAIL = os.getenv("NOTIFY_EMAIL", "").strip() or GMAIL_ADDRESS
 TEAM_NAME = "KidsChessClub"
 
 LAST_TOURNAMENT_FILE = "last_tournament.json"
+TOURNAMENTS_FILE = "tournaments.json"
+IST_OFFSET = timedelta(hours=5, minutes=30)
+# 30-minute arena plus a few minutes for the last games to finish.
+FINISHED_AFTER = timedelta(minutes=35)
 RESULTS_LOG_FILE = "results_log.json"
 STANDINGS_FILE = "STANDINGS.md"
 
@@ -54,6 +58,21 @@ def load_json(path, default):
             return json.load(f)
     except (FileNotFoundError, json.JSONDecodeError):
         return default
+
+
+def finished_without_results(log):
+    """Weekly tournaments that are over but not in the results log yet."""
+    tournaments = load_json(TOURNAMENTS_FILE, [])
+    last = load_json(LAST_TOURNAMENT_FILE, None)
+    if last and all(t["id"] != last["id"] for t in tournaments):
+        tournaments.append(last)
+    logged = {entry["code"] for entry in log}
+    ist_now = datetime.utcnow() + IST_OFFSET
+    return [
+        t for t in sorted(tournaments, key=lambda t: t["ist_start"])
+        if t["code"] not in logged
+        and datetime.strptime(t["ist_start"], "%Y-%m-%d %H:%M") + FINISHED_AFTER <= ist_now
+    ]
 
 
 def fetch_top(tournament_id):
@@ -175,29 +194,25 @@ def main():
         build_and_send(entry["code"], entry["date"], entry["top"], log)
         return
 
-    last = load_json(LAST_TOURNAMENT_FILE, None)
-    if not last:
-        raise SystemExit(
-            f"{LAST_TOURNAMENT_FILE} not found - no weekly tournament recorded yet."
-        )
-
-    if log and log[-1].get("code") == last["code"]:
-        print(f"{last['code']} already has results logged - nothing to do.")
+    pending = finished_without_results(log)
+    if not pending:
+        print("No finished tournament is waiting for results - nothing to do.")
         return
 
-    top = fetch_top(last["id"])
-    log.append({"code": last["code"], "date": last["ist_date"], "top": top})
-    with open(RESULTS_LOG_FILE, "w", encoding="utf-8") as f:
-        json.dump(log, f, indent=2)
+    for t in pending:
+        top = fetch_top(t["id"])
+        log.append({"code": t["code"], "date": t["ist_date"], "top": top})
+        with open(RESULTS_LOG_FILE, "w", encoding="utf-8") as f:
+            json.dump(log, f, indent=2)
+        build_and_send(t["code"], t["ist_date"], top, log)
 
-    build_and_send(last["code"], last["ist_date"], top, log)
 
-
-try:
-    main()
-except SystemExit as exc:
-    send_alert(str(exc))
-    raise
-except Exception as exc:
-    send_alert(f"{type(exc).__name__}: {exc}")
-    raise
+if __name__ == "__main__":
+    try:
+        main()
+    except SystemExit as exc:
+        send_alert(str(exc))
+        raise
+    except Exception as exc:
+        send_alert(f"{type(exc).__name__}: {exc}")
+        raise

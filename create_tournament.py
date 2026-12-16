@@ -21,6 +21,12 @@ TEAM_NAME = "KidsChessClub"
 COUNTER_FILE = "counter.txt"
 COUNTER_START = 82
 LAST_TOURNAMENT_FILE = "last_tournament.json"
+# Every weekly tournament, so results still find one after a newer one exists.
+TOURNAMENTS_FILE = "tournaments.json"
+# Scheduled runs only create a tournament this close to its start. A delayed run
+# that lands after Wednesday's start must not create next week's.
+CREATE_WINDOW = timedelta(hours=48)
+MANUAL_RUN = os.getenv("GITHUB_EVENT_NAME", "") == "workflow_dispatch"
 PUZZLE_PAGE_URL = "https://kkirankumarbec.github.io/lichess-weekly-auto/"
 
 CLOCK_MINUTES = 5
@@ -53,6 +59,43 @@ def load_counter():
 def save_counter(n):
     with open(COUNTER_FILE, "w") as f:
         f.write(str(n))
+
+
+def load_json(path, default):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (FileNotFoundError, ValueError):
+        return default
+
+
+def save_json(path, data):
+    with open(path, "w") as f:
+        json.dump(data, f, indent=2)
+
+
+def record_tournament(entry):
+    tournaments = load_json(TOURNAMENTS_FILE, [])
+    if all(t["id"] != entry["id"] for t in tournaments):
+        tournaments.append(entry)
+        save_json(TOURNAMENTS_FILE, tournaments)
+
+
+def send_match_day_email(last, now):
+    """Email the link on the day itself, once, if it was created earlier."""
+    if (now + IST_OFFSET).strftime("%Y-%m-%d") != last["ist_date"]:
+        print(f"Tournament {last['code']} for {last['ist_date']} already "
+              f"exists - nothing to do until match day.")
+        return
+    if last.get("match_day_emailed"):
+        print(f"Match-day email for {last['code']} already sent.")
+        return
+    ist_start = datetime.strptime(last["ist_start"], "%Y-%m-%d %H:%M")
+    url = f"https://lichess.org/tournament/{last['id']}"
+    subject, body = build_email(last["code"], url, ist_start, "weekly")
+    send_email("TODAY: " + subject, body)
+    last["match_day_emailed"] = True
+    save_json(LAST_TOURNAMENT_FILE, last)
 
 
 def send_email(subject, body):
@@ -130,14 +173,13 @@ def main():
     else:
         start = next_wednesday()
         target_ist_date = (start + IST_OFFSET).strftime("%Y-%m-%d")
-        try:
-            with open(LAST_TOURNAMENT_FILE) as f:
-                last = json.load(f)
-        except (FileNotFoundError, ValueError):
-            last = {}
+        last = load_json(LAST_TOURNAMENT_FILE, {})
         if last.get("ist_date") == target_ist_date:
-            print(f"Tournament {last.get('code')} for {target_ist_date} "
-                  f"already exists - nothing to do.")
+            send_match_day_email(last, now)
+            return
+        if start - now > CREATE_WINDOW and not MANUAL_RUN:
+            print(f"Next tournament is {target_ist_date} - too early to create "
+                  f"it, nothing to do.")
             return
         counter_n = load_counter()
         code = f"KCC{counter_n}"
@@ -206,29 +248,30 @@ def main():
     print("Tournament Created Successfully")
 
     if MODE == "weekly" and url:
-        with open(LAST_TOURNAMENT_FILE, "w") as f:
-            json.dump(
-                {
-                    "id": data["id"],
-                    "code": code,
-                    "ist_date": ist_start.strftime("%Y-%m-%d"),
-                    "ist_start": ist_start.strftime("%Y-%m-%d %H:%M"),
-                },
-                f,
-                indent=2,
-            )
+        entry = {
+            "id": data["id"],
+            "code": code,
+            "ist_date": ist_start.strftime("%Y-%m-%d"),
+            "ist_start": ist_start.strftime("%Y-%m-%d %H:%M"),
+        }
+        record_tournament(entry)
+        save_json(LAST_TOURNAMENT_FILE, entry)
         print("Recorded", LAST_TOURNAMENT_FILE)
 
     if url:
         subject, body = build_email(code, url, ist_start, MODE)
         send_email(subject, body)
+        if MODE == "weekly" and (now + IST_OFFSET).date() == ist_start.date():
+            entry["match_day_emailed"] = True
+            save_json(LAST_TOURNAMENT_FILE, entry)
 
 
-try:
-    main()
-except SystemExit as exc:
-    send_alert(str(exc))
-    raise
-except Exception as exc:
-    send_alert(f"{type(exc).__name__}: {exc}")
-    raise
+if __name__ == "__main__":
+    try:
+        main()
+    except SystemExit as exc:
+        send_alert(str(exc))
+        raise
+    except Exception as exc:
+        send_alert(f"{type(exc).__name__}: {exc}")
+        raise

@@ -2,7 +2,8 @@ name: Weekly Tournament Results
 
 on:
   schedule:
-    - cron: '45 15 * * 3'
+    - cron: '57 15 * * 3'   # Wed 9:27 PM IST
+    - cron: '47 3 * * 4'    # Thu 9:17 AM IST (backup)
   workflow_dispatch:
     inputs:
       resend:
@@ -53,4 +54,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add results_log.json STANDINGS.md
           git diff --cached --quiet || git commit -m "Update results log and standings"
+          git pull --rebase origin main
           git push
