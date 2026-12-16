@@ -1,11 +1,16 @@
 {
-  "updatedAtUtc": "2026-12-15 04:52:30",
+  "updatedAtUtc": "2026-12-16 03:37:52",
   "week": "2026-W51",
-  "thisWeek": [],
+  "thisWeek": [
+    {
+      "name": "Kaish",
+      "points": 1
+    }
+  ],
   "allTime": [
     {
       "name": "Kaish",
-      "points": 13
+      "points": 14
     },
     {
       "name": "Shivansh Shailesh",
