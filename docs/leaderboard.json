@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2026-12-16 15:15:10",
+  "updatedAtUtc": "2026-12-16 22:58:44",
   "week": "2026-W51",
   "thisWeek": [
     {
@@ -8,6 +8,10 @@
     },
     {
       "name": "Kaish",
+      "points": 1
+    },
+    {
+      "name": "Sai Sushvith C",
       "points": 1
     },
     {
@@ -29,6 +33,10 @@
       "points": 5
     },
     {
+      "name": "Sai Sushvith C",
+      "points": 5
+    },
+    {
       "name": "Vyaan",
       "points": 5
     },
@@ -38,10 +46,6 @@
     },
     {
       "name": "Mugdha SV",
-      "points": 4
-    },
-    {
-      "name": "Sai Sushvith C",
       "points": 4
     },
     {
