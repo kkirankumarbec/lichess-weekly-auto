@@ -1,21 +1,21 @@
 {
-  "puzzleId": "oWZAD",
-  "date": "2026-12-16",
+  "puzzleId": "u2khj",
+  "date": "2026-12-18",
   "week": "2026-W51",
-  "pulledAtUtc": "2026-12-16 11:53:05",
-  "fen": "3R4/8/8/8/8/6k1/2r5/6K1 b - - 39 84",
-  "sideToMove": "black",
+  "pulledAtUtc": "2026-12-18 05:47:07",
+  "fen": "r1bqk2r/pp3ppp/4p3/3p4/1b1Pn3/2NQ1N2/PP3PPP/R1B1K2R w KQkq - 0 11",
+  "sideToMove": "white",
   "solution": [
-    "c2c1",
-    "d8d1",
-    "c1d1"
+    "d3b5",
+    "c8d7",
+    "b5b4"
   ],
-  "rating": 754,
+  "rating": 1092,
   "themes": [
     "short",
-    "rookEndgame",
-    "endgame",
-    "mateIn2"
+    "advantage",
+    "fork",
+    "opening"
   ],
-  "lichessUrl": "https://lichess.org/training/oWZAD"
+  "lichessUrl": "https://lichess.org/training/u2khj"
 }
