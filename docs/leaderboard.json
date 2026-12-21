@@ -1,7 +1,16 @@
 {
-  "updatedAtUtc": "2026-12-21 05:05:02",
+  "updatedAtUtc": "2026-12-21 17:46:51",
   "week": "2026-W52",
-  "thisWeek": [],
+  "thisWeek": [
+    {
+      "name": "Daivik Mukherjee",
+      "points": 1
+    },
+    {
+      "name": "Shivansh Shailesh",
+      "points": 1
+    }
+  ],
   "allTime": [
     {
       "name": "Kaish",
@@ -9,7 +18,11 @@
     },
     {
       "name": "Shivansh Shailesh",
-      "points": 9
+      "points": 10
+    },
+    {
+      "name": "Daivik Mukherjee",
+      "points": 5
     },
     {
       "name": "Nithin",
@@ -25,10 +38,6 @@
     },
     {
       "name": "Daivik",
-      "points": 4
-    },
-    {
-      "name": "Daivik Mukherjee",
       "points": 4
     },
     {
