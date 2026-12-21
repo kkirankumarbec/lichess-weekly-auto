@@ -1,21 +1,21 @@
 {
-  "puzzleId": "u2khj",
-  "date": "2026-12-18",
-  "week": "2026-W51",
-  "pulledAtUtc": "2026-12-18 05:47:07",
-  "fen": "r1bqk2r/pp3ppp/4p3/3p4/1b1Pn3/2NQ1N2/PP3PPP/R1B1K2R w KQkq - 0 11",
-  "sideToMove": "white",
+  "puzzleId": "rVtm6",
+  "date": "2026-12-21",
+  "week": "2026-W52",
+  "pulledAtUtc": "2026-12-21 06:05:00",
+  "fen": "3r4/3P2k1/3R4/2p1nB2/4P2P/2P1K3/8/8 b - - 6 51",
+  "sideToMove": "black",
   "solution": [
-    "d3b5",
-    "c8d7",
-    "b5b4"
+    "e5c4",
+    "e3f4",
+    "c4d6"
   ],
-  "rating": 1092,
+  "rating": 785,
   "themes": [
+    "endgame",
     "short",
     "advantage",
-    "fork",
-    "opening"
+    "fork"
   ],
-  "lichessUrl": "https://lichess.org/training/u2khj"
+  "lichessUrl": "https://lichess.org/training/rVtm6"
 }
