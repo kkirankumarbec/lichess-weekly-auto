@@ -1,21 +1,21 @@
 {
-  "puzzleId": "rVtm6",
-  "date": "2026-12-21",
+  "puzzleId": "dBEJy",
+  "date": "2026-12-23",
   "week": "2026-W52",
-  "pulledAtUtc": "2026-12-21 06:05:00",
-  "fen": "3r4/3P2k1/3R4/2p1nB2/4P2P/2P1K3/8/8 b - - 6 51",
-  "sideToMove": "black",
+  "pulledAtUtc": "2026-12-23 06:25:18",
+  "fen": "1r2r1k1/1bq3pp/p4b2/1pBp3Q/2p5/2N5/PPP2PPP/R3R1K1 w - - 2 20",
+  "sideToMove": "white",
   "solution": [
-    "e5c4",
-    "e3f4",
-    "c4d6"
+    "e1e8",
+    "b8e8",
+    "h5e8"
   ],
-  "rating": 785,
+  "rating": 1065,
   "themes": [
-    "endgame",
+    "mateIn2",
+    "middlegame",
     "short",
-    "advantage",
-    "fork"
+    "kingsideAttack"
   ],
-  "lichessUrl": "https://lichess.org/training/rVtm6"
+  "lichessUrl": "https://lichess.org/training/dBEJy"
 }

@@ -521,5 +521,26 @@
       "fork"
     ],
     "lichessUrl": "https://lichess.org/training/rVtm6"
+  },
+  {
+    "puzzleId": "dBEJy",
+    "date": "2026-12-23",
+    "week": "2026-W52",
+    "pulledAtUtc": "2026-12-23 06:25:18",
+    "fen": "1r2r1k1/1bq3pp/p4b2/1pBp3Q/2p5/2N5/PPP2PPP/R3R1K1 w - - 2 20",
+    "sideToMove": "white",
+    "solution": [
+      "e1e8",
+      "b8e8",
+      "h5e8"
+    ],
+    "rating": 1065,
+    "themes": [
+      "mateIn2",
+      "middlegame",
+      "short",
+      "kingsideAttack"
+    ],
+    "lichessUrl": "https://lichess.org/training/dBEJy"
   }
 ]
