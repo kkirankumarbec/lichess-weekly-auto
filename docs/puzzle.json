@@ -1,21 +1,21 @@
 {
-  "puzzleId": "dBEJy",
-  "date": "2026-12-23",
+  "puzzleId": "bmSEr",
+  "date": "2026-12-25",
   "week": "2026-W52",
-  "pulledAtUtc": "2026-12-23 06:25:18",
-  "fen": "1r2r1k1/1bq3pp/p4b2/1pBp3Q/2p5/2N5/PPP2PPP/R3R1K1 w - - 2 20",
-  "sideToMove": "white",
+  "pulledAtUtc": "2026-12-25 06:48:08",
+  "fen": "8/6k1/p1Qbqp1p/1p1p2p1/P2P4/4PN1P/1P3KP1/8 b - - 0 32",
+  "sideToMove": "black",
   "solution": [
-    "e1e8",
-    "b8e8",
-    "h5e8"
+    "d6g3",
+    "f2g3",
+    "e6c6"
   ],
-  "rating": 1065,
+  "rating": 1043,
   "themes": [
-    "mateIn2",
-    "middlegame",
+    "endgame",
     "short",
-    "kingsideAttack"
+    "crushing",
+    "discoveredAttack"
   ],
-  "lichessUrl": "https://lichess.org/training/dBEJy"
+  "lichessUrl": "https://lichess.org/training/bmSEr"
 }

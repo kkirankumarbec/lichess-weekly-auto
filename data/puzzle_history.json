@@ -542,5 +542,26 @@
       "kingsideAttack"
     ],
     "lichessUrl": "https://lichess.org/training/dBEJy"
+  },
+  {
+    "puzzleId": "bmSEr",
+    "date": "2026-12-25",
+    "week": "2026-W52",
+    "pulledAtUtc": "2026-12-25 06:48:08",
+    "fen": "8/6k1/p1Qbqp1p/1p1p2p1/P2P4/4PN1P/1P3KP1/8 b - - 0 32",
+    "sideToMove": "black",
+    "solution": [
+      "d6g3",
+      "f2g3",
+      "e6c6"
+    ],
+    "rating": 1043,
+    "themes": [
+      "endgame",
+      "short",
+      "crushing",
+      "discoveredAttack"
+    ],
+    "lichessUrl": "https://lichess.org/training/bmSEr"
   }
 ]
