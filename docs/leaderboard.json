@@ -1,7 +1,11 @@
 {
-  "updatedAtUtc": "2026-12-25 00:01:42",
+  "updatedAtUtc": "2026-12-25 11:26:20",
   "week": "2026-W52",
   "thisWeek": [
+    {
+      "name": "Nithin",
+      "points": 2
+    },
     {
       "name": "Daivik",
       "points": 1
@@ -16,10 +20,6 @@
     },
     {
       "name": "Mugdha SV",
-      "points": 1
-    },
-    {
-      "name": "Nithin",
       "points": 1
     },
     {
@@ -46,7 +46,7 @@
     },
     {
       "name": "Nithin",
-      "points": 6
+      "points": 7
     },
     {
       "name": "Daivik",
