@@ -1,21 +1,19 @@
 {
-  "puzzleId": "bmSEr",
-  "date": "2026-12-25",
-  "week": "2026-W52",
-  "pulledAtUtc": "2026-12-25 06:48:08",
-  "fen": "8/6k1/p1Qbqp1p/1p1p2p1/P2P4/4PN1P/1P3KP1/8 b - - 0 32",
-  "sideToMove": "black",
+  "puzzleId": "fkp4G",
+  "date": "2026-12-28",
+  "week": "2026-W53",
+  "pulledAtUtc": "2026-12-28 07:14:59",
+  "fen": "2b1rr2/2p4k/1p1p3p/p1n4q/2P1P3/2B2PQp/PP6/2RR1B1K w - - 1 34",
+  "sideToMove": "white",
   "solution": [
-    "d6g3",
-    "f2g3",
-    "e6c6"
+    "g3g7"
   ],
-  "rating": 1043,
+  "rating": 776,
   "themes": [
-    "endgame",
-    "short",
-    "crushing",
-    "discoveredAttack"
+    "oneMove",
+    "mateIn1",
+    "master",
+    "middlegame"
   ],
-  "lichessUrl": "https://lichess.org/training/bmSEr"
+  "lichessUrl": "https://lichess.org/training/fkp4G"
 }

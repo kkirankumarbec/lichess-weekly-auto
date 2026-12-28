@@ -563,5 +563,24 @@
       "discoveredAttack"
     ],
     "lichessUrl": "https://lichess.org/training/bmSEr"
+  },
+  {
+    "puzzleId": "fkp4G",
+    "date": "2026-12-28",
+    "week": "2026-W53",
+    "pulledAtUtc": "2026-12-28 07:14:59",
+    "fen": "2b1rr2/2p4k/1p1p3p/p1n4q/2P1P3/2B2PQp/PP6/2RR1B1K w - - 1 34",
+    "sideToMove": "white",
+    "solution": [
+      "g3g7"
+    ],
+    "rating": 776,
+    "themes": [
+      "oneMove",
+      "mateIn1",
+      "master",
+      "middlegame"
+    ],
+    "lichessUrl": "https://lichess.org/training/fkp4G"
   }
 ]
