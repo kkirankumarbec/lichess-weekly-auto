@@ -582,5 +582,25 @@
       "middlegame"
     ],
     "lichessUrl": "https://lichess.org/training/fkp4G"
+  },
+  {
+    "puzzleId": "45Rl4",
+    "date": "2026-12-30",
+    "week": "2026-W53",
+    "pulledAtUtc": "2026-12-30 07:01:52",
+    "fen": "6k1/1p3q1p/1Bp3pQ/3p4/1P1Pp3/7P/r4PP1/2R3K1 b - - 0 30",
+    "sideToMove": "black",
+    "solution": [
+      "f7f2",
+      "g1h2",
+      "f2g2"
+    ],
+    "rating": 753,
+    "themes": [
+      "short",
+      "endgame",
+      "mateIn2"
+    ],
+    "lichessUrl": "https://lichess.org/training/45Rl4"
   }
 ]
