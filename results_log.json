@@ -525,5 +525,36 @@
         "score": 5
       }
     ]
+  },
+  {
+    "code": "KCC105",
+    "date": "2026-12-30",
+    "top": [
+      {
+        "rank": 1,
+        "name": "KhushiSK",
+        "score": 12
+      },
+      {
+        "rank": 2,
+        "name": "Ramdsmax28",
+        "score": 10
+      },
+      {
+        "rank": 3,
+        "name": "shreyansh1307",
+        "score": 8
+      },
+      {
+        "rank": 4,
+        "name": "Ricku_2017",
+        "score": 8
+      },
+      {
+        "rank": 5,
+        "name": "Sai_Sushvith",
+        "score": 6
+      }
+    ]
   }
 ]
