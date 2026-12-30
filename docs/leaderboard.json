@@ -1,9 +1,17 @@
 {
-  "updatedAtUtc": "2026-12-30 05:53:36",
+  "updatedAtUtc": "2026-12-30 15:56:46",
   "week": "2026-W53",
   "thisWeek": [
     {
       "name": "Daivik",
+      "points": 2
+    },
+    {
+      "name": "hima bindu",
+      "points": 1
+    },
+    {
+      "name": "Sai Sushvith C",
       "points": 1
     }
   ],
@@ -17,11 +25,15 @@
       "points": 10
     },
     {
+      "name": "Daivik",
+      "points": 7
+    },
+    {
       "name": "Nithin",
       "points": 7
     },
     {
-      "name": "Daivik",
+      "name": "Sai Sushvith C",
       "points": 6
     },
     {
@@ -33,20 +45,16 @@
       "points": 5
     },
     {
-      "name": "Sai Sushvith C",
-      "points": 5
-    },
-    {
       "name": "Vyaan",
       "points": 5
     },
     {
-      "name": "Varunya",
+      "name": "hima bindu",
       "points": 4
     },
     {
-      "name": "hima bindu",
-      "points": 3
+      "name": "Varunya",
+      "points": 4
     },
     {
       "name": "kavinesh",
