@@ -1,20 +1,29 @@
 {
-  "puzzleId": "45Rl4",
-  "date": "2026-12-30",
+  "puzzleId": "aAaTf",
+  "date": "2027-01-01",
   "week": "2026-W53",
-  "pulledAtUtc": "2026-12-30 07:01:52",
-  "fen": "6k1/1p3q1p/1Bp3pQ/3p4/1P1Pp3/7P/r4PP1/2R3K1 b - - 0 30",
-  "sideToMove": "black",
+  "pulledAtUtc": "2027-01-01 07:29:03",
+  "fen": "8/8/3p1k1K/1p3r1P/8/8/5R2/8 w - - 2 50",
+  "sideToMove": "white",
   "solution": [
-    "f7f2",
-    "g1h2",
-    "f2g2"
+    "f2f5",
+    "f6f5",
+    "h6g7",
+    "d6d5",
+    "h5h6",
+    "d5d4",
+    "h6h7",
+    "d4d3",
+    "h7h8q"
   ],
-  "rating": 753,
+  "rating": 775,
   "themes": [
-    "short",
+    "veryLong",
     "endgame",
-    "mateIn2"
+    "advancedPawn",
+    "crushing",
+    "rookEndgame",
+    "promotion"
   ],
-  "lichessUrl": "https://lichess.org/training/45Rl4"
+  "lichessUrl": "https://lichess.org/training/aAaTf"
 }
