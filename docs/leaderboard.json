@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2027-01-01 01:19:32",
+  "updatedAtUtc": "2027-01-01 12:29:01",
   "week": "2026-W53",
   "thisWeek": [
     {
@@ -11,6 +11,10 @@
       "points": 1
     },
     {
+      "name": "Kaish",
+      "points": 1
+    },
+    {
       "name": "Sai Sushvith C",
       "points": 1
     }
@@ -18,7 +22,7 @@
   "allTime": [
     {
       "name": "Kaish",
-      "points": 16
+      "points": 17
     },
     {
       "name": "Shivansh Shailesh",
