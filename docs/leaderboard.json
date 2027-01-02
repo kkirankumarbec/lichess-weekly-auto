@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2027-01-01 22:04:02",
+  "updatedAtUtc": "2027-01-02 05:45:55",
   "week": "2026-W53",
   "thisWeek": [
     {
@@ -16,6 +16,10 @@
     },
     {
       "name": "Sai Sushvith C",
+      "points": 1
+    },
+    {
+      "name": "Sanav",
       "points": 1
     }
   ],
@@ -118,6 +122,10 @@
     },
     {
       "name": "Samiksh Jain",
+      "points": 1
+    },
+    {
+      "name": "Sanav",
       "points": 1
     }
   ]
