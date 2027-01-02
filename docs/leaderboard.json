@@ -1,5 +1,5 @@
 {
-  "updatedAtUtc": "2027-01-02 05:45:55",
+  "updatedAtUtc": "2027-01-02 15:14:41",
   "week": "2026-W53",
   "thisWeek": [
     {
@@ -15,11 +15,19 @@
       "points": 1
     },
     {
+      "name": "Mugdha SV",
+      "points": 1
+    },
+    {
       "name": "Sai Sushvith C",
       "points": 1
     },
     {
       "name": "Sanav",
+      "points": 1
+    },
+    {
+      "name": "tarun",
       "points": 1
     }
   ],
@@ -41,15 +49,15 @@
       "points": 7
     },
     {
+      "name": "Mugdha SV",
+      "points": 6
+    },
+    {
       "name": "Sai Sushvith C",
       "points": 6
     },
     {
       "name": "Daivik Mukherjee",
-      "points": 5
-    },
-    {
-      "name": "Mugdha SV",
       "points": 5
     },
     {
@@ -126,6 +134,10 @@
     },
     {
       "name": "Sanav",
+      "points": 1
+    },
+    {
+      "name": "tarun",
       "points": 1
     }
   ]
